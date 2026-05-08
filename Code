@@ -1,0 +1,60 @@
+
+# data
+students = [
+    {"id": 1, "name": "Alice", "grade": 10},
+    {"id": 2, "name": "Brian", "grade": 9}
+]
+
+snacks = [
+    {"id": 1, "name": "Piattos", "price": 20},
+    {"id": 2, "name": "Oreo", "price": 15}
+]
+
+sales = [
+    {"student_id": 1, "snack_id": 1, "qty": 2},
+    {"student_id": 2, "snack_id": 2, "qty": 1}
+]
+
+
+# add
+students.append({"id": 3, "name": "Carla(again)", "grade": 10})
+snacks.append({"id": 3, "name": "Cloud5", "price": 25})
+sales.append({"student_id": 3, "snack_id": 1, "qty": 3})
+
+
+# show
+print("Students:")
+for s in students:
+    print(s)
+
+print("\nSnacks:")
+for s in snacks:
+    print(s)
+
+print("\nSales:")
+for s in sales:
+    print(s)
+
+
+# update
+for s in students:
+    if s["id"] == 1:
+        s["grade"] = 11
+
+
+# delete
+students = [s for s in students if s["id"] != 2]
+
+
+# report
+total = 0
+for s in sales:
+    total += s["qty"]
+
+print("\nTotal sold:", total)
+
+
+# final
+print("\nFinal students:", students)
+```
+
